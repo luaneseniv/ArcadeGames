@@ -1,0 +1,8 @@
+.vscode/
+*.code-workspace
+
+build/
+_temp/
+
+_raylib_cache/
+_raylib_src_custom/
